@@ -1,3 +1,5 @@
+> **Archived.** This repo is no longer maintained. Its functionality now lives in [ifc-lite](https://github.com/LTplus-AG/ifc-lite): browser IFC parsing is `@ifc-lite/parser`.
+
 # IFC Browser Parser
 
 A TypeScript-based parser for Industry Foundation Classes (IFC) files, designed to efficiently extract data from Ifc models.
